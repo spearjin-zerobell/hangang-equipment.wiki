@@ -9,7 +9,7 @@
 |[김영종](https://github.com/yeongjong310)|[박창진](https://github.com/spearjin)|
 
 ## 사용 기술 스텍
-1. Webpack, Typescript, Jest
+1. Webpack, CSS-modules, Typescript, Jest
 
 ## 기능 요구사항 및 역할 분배
 + [기능 요구 사항과 역할 분배에 대한 문서](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EB%B0%8F-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%B0%B0)
