@@ -20,5 +20,6 @@
 
 ||일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|---|
-|sprint-1||||||||
+|sprint-1|[21-10-31 Day1](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-10-31%5D-Day1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|[21-11-01 Day2](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-01%5D-Day2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|[21-11-02 Day3](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-02%5D-Day3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|[21-11-03 Day4](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-03%5D-Day4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|[21-11-04 Day5](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-04%5D-Day5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|||
+|sprint-2||||||[21-11-05 Day6](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-05%5D-Day6-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|[21-11-06 Day7](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-06%5D-Day7-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|
 |sprint-2||||||||
