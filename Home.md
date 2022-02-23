@@ -1,5 +1,8 @@
 한강종합설비를 소개하는 웹 서비스를 제작하는 프로젝트입니다.
 
+## 배포
+- [배포 링크](https://hangangg.herokuapp.com/)
+
 ## 기획
 - [기획 문서로 이동](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%EA%B8%B0%ED%9A%8D)
 
