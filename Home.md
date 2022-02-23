@@ -1,7 +1,7 @@
 한강종합설비를 소개하는 웹 서비스를 제작하는 프로젝트입니다.
 
 ## 기획
-- [기획 페이지로 이동](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%EA%B8%B0%ED%9A%8D)
+- [기획 문서로 이동](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%EA%B8%B0%ED%9A%8D)
 
 ## 팀 소개
 |팀장|팀원|
@@ -12,10 +12,10 @@
 1. Webpack, CSS-modules, Typescript, Jest
 
 ## 기능 요구사항 및 역할 분배
-+ [기능 요구 사항과 역할 분배에 대한 문서로 이동](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EB%B0%8F-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%B0%B0)
++ [기능 요구 사항과 역할 분배 문서로 이동](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EB%B0%8F-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%B0%B0)
 
 ## 컨벤션
-+ [컨벤션에 대한 문서로 이동](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
++ [컨벤션 문서로 이동](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 데일리 스크럼 
 + 하루 작업 끝난 후 10분 내외로 진행
@@ -28,3 +28,4 @@
 |sprint-2|[21-11-07 Day8](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-07%5D-Day8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|[21-11-08 Day9](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-08%5D-Day9-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|[21-11-9 Day10](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-09%5D-Day10-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)|[21-11-10 Day11](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%5B21-11-10%5D-Day11-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD(%EB%A7%88%EC%A7%80%EB%A7%89))||||
 
 ## 회고
++ [회고 문서로 이동](https://github.com/spearjin-zerobell/hangang-equipment/wiki/%ED%9A%8C%EA%B3%A0)
